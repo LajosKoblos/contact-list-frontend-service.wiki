@@ -14,7 +14,7 @@ Return HttpStatus.OK
 	role : null
 }
 
-*createUser(userResource)
+* createUser(userResource)
 Parameters
   userResource = 
   {
@@ -26,7 +26,7 @@ Parameters
 Return HttpStatus.CREATED
 	CREATED with location like this "http://localhost:8080/users/1"
 	
-*getUsers()
+* getUsers()
 Parameters
 	N/A
 
@@ -37,7 +37,7 @@ Return HttpStatus.OK
 	role : "ADMIN" || "USER"
   }
   
-*getUser(userId)
+* getUser(userId)
 Parameters
 	userId is a string in pathvariable
 	
