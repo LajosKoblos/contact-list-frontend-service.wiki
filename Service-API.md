@@ -1,4 +1,7 @@
-UserService
+# AuthService
+* 
+
+# UserService
 * changeUserPassword(passwordChangeModel)
 Parameters
   passwordChangeModel = 
@@ -49,7 +52,7 @@ Return HttpStatus.OK
   }
 	
 
-ContactService
+# ContactService
 * getContact(groupId, contactId)
     return contact
 * getContactsInGroup(groupId)
@@ -62,7 +65,7 @@ ContactService
 * validateContact(contact)
     return errorObject
 
-ContactGroupService
+# ContactGroupService
 * listGroups():
     HTTP request: 'GET' 
     URI: '/groups' 
