@@ -50,7 +50,14 @@ Return HttpStatus.OK
 	
 
 ContactService
-* 
+* getContact(groupId, contactId)
+    return {}
+* getContactsInGroup(groupId)
+    return [{}]
+* addContactToGroup(groupId, contact)
+    return errorObject
+* validateContact(contact)
+    return errorObject
 
 ContactGroupService
 * listGroups():
