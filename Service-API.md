@@ -1,5 +1,53 @@
 UserService
-* 
+* changeUserPassword(passwordChangeModel)
+Parameters
+  passwordChangeModel = 
+	{
+	 newPassword : "newPassword",
+	 oldPassword : "oldPassword"
+	}
+
+Return HttpStatus.OK
+{
+	userName : "userName",
+	password : null,
+	role : null
+}
+
+*createUser(userResource)
+Parameters
+  userResource = 
+  {
+	userName : "userName",
+	password : "password",
+	role : "ADMIN" || "USER"
+  }
+
+Return HttpStatus.CREATED
+	CREATED with location like this "http://localhost:8080/users/1"
+	
+*getUsers()
+Parameters
+	N/A
+
+Return HttpStatus.OK
+  {
+	userName : "userName",
+	password : "password",
+	role : "ADMIN" || "USER"
+  }
+  
+*getUser(userId)
+Parameters
+	userId is a string in pathvariable
+	
+Return HttpStatus.OK
+  {
+	userName : "userName",
+	password : "password",
+	role : "ADMIN" || "USER"
+  }
+	
 
 ContactService
 * 
