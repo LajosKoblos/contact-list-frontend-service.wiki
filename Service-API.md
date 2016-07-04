@@ -56,15 +56,23 @@ Return HttpStatus.OK
 
 # ContactService
 * **getContact**(groupId, contactId)
+
     return contact
+* **getContactByExample**(groupId, contact) //no validation on contact
+
+    return [contact]
 * **getContactsInGroup**(groupId)
+
     return [contact]
 * **addContactToGroup**(groupId, contact)
+
     return errorObject
 * **updateContact**(groupId, contact)
+
     return errorObject
 * **deleteContact**(groupId, contactid) 
 * **validateContact**(contact)
+
     return errorObject
 
 # ContactGroupService
