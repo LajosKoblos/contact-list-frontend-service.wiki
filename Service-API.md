@@ -1,8 +1,10 @@
 # AuthService
-* 
+* **login**(userName, password)
+    return { tokenId: }
+* **logout**()
 
 # UserService
-* changeUserPassword(passwordChangeModel)
+* **changeUserPassword**(passwordChangeModel)
 Parameters
   passwordChangeModel = 
 	{
@@ -17,7 +19,7 @@ Return HttpStatus.OK
 	role : null
 }
 
-* createUser(userResource)
+* **createUser**(userResource)
 Parameters
   userResource = 
   {
@@ -29,7 +31,7 @@ Parameters
 Return HttpStatus.CREATED
 	CREATED with location like this "http://localhost:8080/users/1"
 	
-* getUsers()
+* **getUsers**()
 Parameters
 	N/A
 
@@ -40,7 +42,7 @@ Return HttpStatus.OK
 	role : "ADMIN" || "USER"
   }
   
-* getUser(userId)
+* **getUser**(userId)
 Parameters
 	userId is a string in pathvariable
 	
@@ -53,20 +55,20 @@ Return HttpStatus.OK
 	
 
 # ContactService
-* getContact(groupId, contactId)
+* **getContact**(groupId, contactId)
     return contact
-* getContactsInGroup(groupId)
+* **getContactsInGroup**(groupId)
     return [contact]
-* addContactToGroup(groupId, contact)
+* **addContactToGroup**(groupId, contact)
     return errorObject
-* updateContact(groupId, contact)
+* **updateContact**(groupId, contact)
     return errorObject
-* deleteContact(groupId, contactid) 
-* validateContact(contact)
+* **deleteContact**(groupId, contactid) 
+* **validateContact**(contact)
     return errorObject
 
 # ContactGroupService
-* listGroups():
+* **listGroups**():
     HTTP request: 'GET' 
     URI: '/groups' 
     HEADERS: 'Authorization' 
