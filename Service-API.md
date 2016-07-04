@@ -82,3 +82,27 @@ Return HttpStatus.OK
                  displayName: displayName2
              }  { ...     
              }]
+
+* **createGroup**():
+    HTTP request: 'POST' 
+    URI: '/groups' 
+    HEADERS: 'Authorization' 
+    REQUEST BODY: {
+                     name: name,
+                     displayName: displayName
+                  }
+    returns: HttpStatus 201 CREATED
+             HEADERS: location URI '/groups/{displayName}'
+             []
+
+* **renameGroup**():
+    HTTP request: 'PUT' 
+    URI: '/groups/{displayName}' 
+    HEADERS: 'Authorization' 
+    REQUEST BODY: {
+                     name: name,
+                     displayName: displayName
+                  }
+    returns: HttpStatus 201 CREATED
+             HEADERS: location URI '/groups/{displayName}'
+             []
