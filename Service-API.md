@@ -116,41 +116,29 @@ Return HttpStatus.OK
     reject: errorObject
 
 # ContactGroupService
-* **listGroups**():
-    HTTP request: 'GET' 
-    URI: '/groups' 
-    HEADERS: 'Authorization' 
-    REQUEST BODY: empty
-    returns: HttpStatus 200 OK
-             [{
-                 name: name,
-                 displayName: displayName
-             } {
-                 name: name2,
-                 displayName: displayName2
-             }  { ...     
-             }]
 
-* **createGroup**():
-    HTTP request: 'POST' 
-    URI: '/groups' 
-    HEADERS: 'Authorization' 
-    REQUEST BODY: {
-                     name: name,
-                     displayName: displayName
-                  }
-    returns: HttpStatus 201 CREATED
-             HEADERS: location URI '/groups/{displayName}'
-             []
+* groupObject:  {
+                 "name": "name",
+                 "displayName": "displayName"
+                }
 
-* **renameGroup**():
-    HTTP request: 'PUT' 
-    URI: '/groups/{displayName}' 
-    HEADERS: 'Authorization' 
-    REQUEST BODY: {
-                     name: name,
-                     displayName: displayName
-                  }
-    returns: HttpStatus 201 CREATED
-             HEADERS: location URI '/groups/{displayName}'
-             []
+* **listGroups**()  return promise
+    
+    resolve: [groupObject]
+
+    reject: errorObject
+
+
+* **createGroup**(name, displayName) return promise
+
+    resolve: groupObject
+
+    reject: errorObject
+
+
+
+* **renameGroup**(name, newDisplayName) return promise
+ 
+    resolve: newGroupObject 
+
+    reject: errorObject
