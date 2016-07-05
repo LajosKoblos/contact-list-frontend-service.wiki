@@ -72,25 +72,41 @@ Return HttpStatus.OK
 	
 
 # ContactService
-* **getContact**(groupId, contactId)
+* **getContact**(groupId, contactId)  return promise
 
-    return contact
-* **getContactByExample**(groupId, contact) //no validation on contact
+    resolve: contact
 
-    return [contact]
-* **getContactsInGroup**(groupId)
+    reject: errorObject
+* **getContactByExample**(groupId, contact)  return promise
 
-    return [contact]
-* **addContactToGroup**(groupId, contact)
+    resolve: [contact]
 
-    return errorObject
-* **updateContact**(groupId, contact)
+    reject: errorObject
+* **getContactsInGroup**(groupId)  return promise
 
-    return errorObject
+    resolve: [contact]
+
+    reject: errorObject
+* **addContactToGroup**(groupId, contact)  return promise
+
+    resolve: contact
+
+    reject: errorObject
+* **updateContact**(groupId, contact)  return promise
+
+    resolve: {}
+
+    reject: errorObject
 * **deleteContact**(groupId, contactid) 
-* **validateContact**(contact)
 
-    return errorObject
+    resolve: {}
+
+    reject: errorObject
+* **validateContact**(contact)  return promise
+
+    resolve: {}
+
+    reject: errorObject
 
 # ContactGroupService
 * **listGroups**():
