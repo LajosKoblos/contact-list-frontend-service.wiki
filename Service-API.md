@@ -52,6 +52,13 @@ Return HttpStatus.OK
 	password : "password",
 	role : "ADMIN" || "USER"
   }
+
+* **setRole**(userId, role)
+Parameters
+	userId is a string in pathvariable
+        role is either "ADMIN" or "USER"
+	
+Return HttpStatus.OK
 	
 
 # ContactService
