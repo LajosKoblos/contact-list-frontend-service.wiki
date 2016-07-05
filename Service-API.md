@@ -1,11 +1,18 @@
 # ErrorObject
 {
-  "**message**": "Validation error",
-  "**statusCode**" : 401,
-  "**fields**": {
-    "**groupId**": ["Should not be null"]
-  },
-  "**httpResponse**": {}
+
+  "message": "Validation error",
+
+  "statusCode" : 401,
+
+  "fields": {
+
+     "groupId": ["Should not be null"]
+
+   },
+
+  "httpResponse": {}
+
 }
 
 # AuthService
