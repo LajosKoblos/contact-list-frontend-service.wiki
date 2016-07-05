@@ -1,3 +1,13 @@
+# ErrorObject
+{
+  "**message**": "Validation error",
+  "**statusCode**" : 401,
+  "**fields**": {
+    "**groupId**": ["Should not be null"]
+  },
+  "**httpResponse**": {}
+}
+
 # AuthService
 * **login**(userName, password)
     return { tokenId: }
