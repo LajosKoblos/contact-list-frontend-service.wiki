@@ -1,7 +1,7 @@
 # ErrorObject
 {
 
-  "message": "Validation error",
+  "message": "Validation Error",
 
   "statusCode" : 401,
 
@@ -14,6 +14,24 @@
   "httpResponse": {}
 
 }
+
+* Error message template for empty fields:
+{
+
+  "message": "Argument Error",
+
+  "statusCode" : 401,
+
+  "fields": {
+
+     "groupId": ["groupId is required"]
+
+   },
+
+  "httpResponse": {}
+
+}
+
 
 # AuthService
 * **login**(userName, password)
