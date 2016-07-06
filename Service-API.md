@@ -7,7 +7,7 @@
 
   "fields": {
 
-     "groupId": ["Should not be null"]
+     "groupId": ["groupId should not be null"]
 
    },
 
@@ -20,15 +20,11 @@
 
   "message": "Argument Error",
 
-  "statusCode" : ,
-
   "fields": {
 
      "groupId": ["groupId is required"]
 
    },
-
-  "httpResponse": {}
 
 }
 
