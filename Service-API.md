@@ -113,7 +113,7 @@ Return HttpStatus.OK
     resolve: contact
 
     reject: errorObject
-* **updateContact**(groupId, contact)  return promise
+* **updateContact**(groupId, contactId, contact)  return promise
 
     resolve: {}
 
