@@ -15,12 +15,12 @@
 
 }
 
-* Error message template for empty fields:
+* **Error message template for empty fields:**
 {
 
   "message": "Argument Error",
 
-  "statusCode" : 401,
+  "statusCode" : ,
 
   "fields": {
 
