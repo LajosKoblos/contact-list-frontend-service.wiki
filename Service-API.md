@@ -160,3 +160,111 @@ Return HttpStatus.OK
     resolve: newGroupObject 
 
     reject: errorObject
+
+# Rest API return values and status codes
+Retruns
+
+
+* /login - authenticate - POST
+	status:  HttpStatus.OK
+	body: {
+		tokenId,
+		role
+	}
+	
+	status: HttpStatus.UNAUTHORIZED, HttpStatus.BAD_REQUEST
+	
+* /groups - createGroup - POST, PUT
+	status: HttpStatus.OK
+	body: {
+		name,
+		displayName
+	}
+	URL location
+	
+	
+* /groups/{groupId}/contacts - GET, POST
+	status: HttpStatus.CREATED, HttpStatus.OK
+	body: {
+		firstName,
+		lastName,
+		homeEmail,
+		workEmail,
+		nickName,
+		jobTitle,
+		contactGroups: [
+			{
+				name,
+				displayName
+			}
+		]
+	}
+	URL location
+
+* /groups/{groupId}/contacts/{contactId} - GET, PUT, DELETE
+	status: HttpStatus.OK
+	body: {
+		firstName,
+		lastName,
+		homeEmail,
+		workEmail,
+		nickName,
+		jobTitle,
+		contactGroups: [
+			{
+				name,
+				displayName
+			}
+		]
+	}
+	
+* /search - POST
+	status: HttpStatus.OK
+	body: {
+		firstName,
+		lastName,
+		homeEmail,
+		workEmail,
+		nickName,
+		jobTitle,
+		contactGroups: [
+			{
+				name,
+				displayName
+			}
+		]
+	}
+	
+* /users/changepassword - PUT
+	status: HttpStatus.OK, HttpStatus.NOT_ACCEPTABLE
+	body: {
+		userName,
+		password,
+		role
+	}
+	
+* /users/create - POST
+	status: HttpStatus.FORBIDDEN
+	URL location
+	
+* /users/ - GET
+	status: HttpStatus.OK
+	body: [
+		{
+			userName,
+			password,
+			role
+		}
+	]
+	
+* /users/{userId} - GET
+	status: HttpStatus.OK, HttpStatus.NOT_FOUND, HttpStatus.FORBIDDEN
+	body: {
+			userName,
+			password,
+			role
+	}
+	
+	
+	
+	
