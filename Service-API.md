@@ -138,9 +138,12 @@ Return HttpStatus.OK
 # ContactGroupService
 
 * groupObject:  {
-                 "name": "name",
-                 "displayName": "displayName"
-                }
+                    "id": {
+                        "userName":"Admin",
+                        "contactGroupName":"name1"
+                    },
+                    "displayName":"displayName1"
+                };
 
 * **listGroups**()  return promise
     
