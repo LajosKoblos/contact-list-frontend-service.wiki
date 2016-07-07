@@ -149,7 +149,7 @@ Return HttpStatus.OK
     reject: errorObject
 
 
-* **createGroup**(name, displayName) return promise
+* **createGroup**(groupObject) return promise
 
     resolve: groupObject
 
@@ -157,9 +157,9 @@ Return HttpStatus.OK
 
 
 
-* **renameGroup**(name, newDisplayName) return promise
+* **renameGroup**(groupObject) return promise
  
-    resolve: newGroupObject 
+    resolve: groupObject
 
     reject: errorObject
 
