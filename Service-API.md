@@ -30,7 +30,13 @@
 
 
 # AuthService
-* **login**(userName, password)
+* **login**(loginModel)
+Parameters
+ loginModel = 
+{
+ userName : "userName",
+ password: "password"
+}
     return { tokenId: }
 * **logout**()
 
