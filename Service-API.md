@@ -116,7 +116,7 @@ Return HttpStatus.OK
     reject: errorObject
 * **addContactToGroup**(groupId, contact)  return promise
 
-    resolve: contact
+    resolve: {}
 
     reject: errorObject
 * **updateContact**(groupId, contactId, contact)  return promise
